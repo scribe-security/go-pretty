@@ -1,6 +1,6 @@
 module github.com/jedib0t/go-pretty/v6
 
-go 1.18
+go 1.25.0
 
 require (
 	github.com/mattn/go-runewidth v0.0.16
@@ -8,7 +8,7 @@ require (
 	github.com/stretchr/testify v1.10.0
 	golang.org/x/sys v0.30.0
 	golang.org/x/term v0.29.0
-	golang.org/x/text v0.22.0
+	golang.org/x/text v0.39.0
 )
 
 require (
